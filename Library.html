@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management</title>
+   
+   <style> 
+      header{
+        text-align:center;
+        color: darkblue;
+        width: 100%;
+    }
+     th,td{
+      border: 1px solid black;
+      padding: 10px;   
+
+    }
+    table{
+          border-spacing: 50px 0; 
+          border-collapse:collapse ;
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Scholars Library</h1>
+        <h4>Read|Think|know</h4>
+
+
+    <nav>
+        <a href="#Home">Home</a>|
+        <a href="#Catalog">Catalog</a>|
+        <a href="#Department">Department</a>|
+        <a href="#Services">Services</a>|
+        <a href="#Membership">Membership</a>|
+        <a href="#Events">Events</a>|
+        <a href="#FAQ">FAQ</a>|
+        <a href="#About">About</a>|
+        <a href="#contact">Contact</a>|
+        <a href="#Sitemap">Sitemap</a>|
+    </nav> <br></br>
+    
+    
+   <form>
+     <label for="search">Search the catalog:</label><br>
+     <input type="search" id="search" name="search" placeholder="e.g., Database Systems"><br>
+     <input type="submit" value="Search"><br>
+</form>
+<hr>
+    </header>
+    <main>
+        <section id="Home">
+          <h2><b>Welcome to scholar library</b></h2>
+          <p><b>this is a demo library website.here you will get
+           catalalog,services,events,membership,FAQ etc sectionv</b></p>
+
+  <h3>Quick Links</h3>
+  <ul>
+   
+     <li>Library rules</li>
+     <li>Borrowing Policy</li>
+    <li>Digital Resources</li>
+</ul>
+
+<h3>Latest Notices</h3>
+<ul>
+    <li>&#x1F550; Mid-Semester Reading Week: 1–7 September</li>
+    <li>&#x1F4C6; New Hours: Sat–Thu, 9:00–20:00; Fri Closed</li>
+    <li>&#x1F4CC; New Members get 2-week extended borrowing</li>
+     </ul>
+</section>
+<hr>
+
+<section id="Catalog"> 
+<h2>Catalog</h2>
+
+<p><b>Sample Books</b></p>
+    <form action="/action.php">
+    <fieldset> 
+          <legend>Filter by Category</legend>
+<label for="101"> 
+<input type="checkbox" value="programming" name="subject" id="101">programming</label> 
+<br>
+<label for="102"> 
+<input type="checkbox" checked value="dbms" name="subject" id="102">dbms </label>
+<br> 
+<label for ="103"> 
+<input type="checkbox" value="network" name="subject" id="103">network </label>
+<br>
+<input type="submit" value="Apply">
+</fieldset>
+ </form>
+ </section>
+
+ <br>
+
+
+ <table>
+    <caption>Sample Book List</caption>
+    <thead>
+        <tr> 
+            <th rowspan="2">#</th>
+              <th rowspan="2">Title</th>
+                <th rowspan="2">Author(s)</th>
+                <th colspan="2"> Publication</th>
+                  <th rowspan="2">Catagory</th>
+                    <th rowspan="2">Availability</th>
+        
+        </tr>
+     <tr>
+        <th>Publisher</th>
+        <th>year</th>
+     </tr>
+    </thead>
+    <tbody>
+   <tr>
+    <td>01</td> 
+     <td>Programming in C</td> 
+       <td>Rabindranath tagore</td> 
+        <td>Prentice Hall</td> 
+         <td>1999</td> 
+         <td>Programming</td>
+          <td>In Shelf</td> 
+   
+   </tr>
+    <tr>
+    <td>02</td> 
+     <td>Database System Concept</td> 
+       <td>Kazi Nazrul</td> 
+        <td>McGraw-Hill</td> 
+         <td>2010</td> 
+         <td>DBMS</td>
+         <td>Checked out</td>
+          </tr>
+           <tr>
+    <td>03</td> 
+     <td>Algorithms</td> 
+       <td>Begum Rokeya</td> 
+        <td>MIT Press</td> 
+         <td>2009</td>  
+         <td>Literature</td>
+         <td>Checked out</td>
+          </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+           <td colspan="7">Total Books Listed:3</td> 
+        </tr>
+    </tfoot>
+ </table>
+ <article>
+    <h3>Featured Book</h3>
+    <figure> <img src="https://ds.rokomari.store/rokomari110/ProductNew20190903/260X372/Aronnok-Bivutivushon_Bondopadhai-7549c-298606.jpg"alt="Aronnyok book cover"height="300">
+     <figcaption><strong>An adventerous Book written by Bivutibhushan</strong></figcaption>
+    </figure>
+     <details>
+      <summary>More details</summary>
+      <dl>
+        <dt>Edition</dt><dd>6th</dd>
+        <dt>Language</dt><dd>Bangla</dd>
+        <dt>Shelf</dt><dd>12-8-25</dd>
+      </dl>
+     </details>
+ </article>
+</br>
+
+ <section id="Department">
+  <h2 id="dept-title">Library Departments</h2>
+  <ul>
+    <li>Acquisitions</li>
+    <li>Catalog</li>
+    <li>Circulation</li>
+    <li>Reference Services</li>
+    <li>Digital library</li>
+    <li>Achive & Special Collections</li>
+  </ul>
+ </section>
+ <hr>
+ <section id="Services">
+  <h3 id="Service-title" >Services</h3>
+  
+  <article>
+    <h4>DIgital Resources</h4>
+    <ul>
+      <li>e-Journals (On-site access)</li>
+      <li>Institutional Repository</li>
+      <li>These & Dissertations (Reading Room)</li>
+    </ul>
+  </article>
+  <article>
+    <h4>Borrowing Policy</h4>
+    <ul>
+      <li>Silence maintained in reading areas</li>
+      <li>Keep phone Silent</li>
+      <li>Bring ID card for entry/Borrowing</li>
+    </ul>
+    
+  </article>
+ </section>
+ <hr>
+ <section id="Membership">
+  <h2 id="title-heading">Membership</h2>
+  <p>Fill up the form</p>
+<form action="/action.php">
+<fieldset>
+<legend>Personal Infomation</legend> 
+<label for="name">Full Name:</label>
+<input type="text" id="name" name="name" placeholder="your name"required><br><br>
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" placeholder="name@example.com"required><br><br>
+<label for="Phone">Phone:</label>
+<input type="Phone" id="Phone" name="Phone" placeholder="+8801XXXXXXXXX"required><br><br>
+<label for="MemberType">Member Type:</label>
+<select name="MemberType" id="MemberType"required><br><br>
+<option value="student">Student</option>
+<option value="Faculty"selected>Faculty</option>
+<option value="Guest">Guest</option>
+</select>
+<br><br>
+<input type="submit" value="Apply">
+<input type="reset" value="Clear">
+<br><br>
+<label>
+  <input type="checkbox"checked>I agree the group rules</label> 
+</label>
+</fieldset>
+</form>
+ <br>
+ 
+  <p>Membership capacity:</p>
+ <li>Current Occupacy <progress min="0" max="100" value="10"></progress></li>
+  
+  <li>Digitilization progress <progress min="0" max="100" value="65"></progress></li>
+ </section>
+<hr>
+<section id="Events">
+  <h2>Upcoming Events</h2>
+  <article>
+  <h3>Author Talk:"Writing Clean Code"</h3>  
+<p><strong>Date:</strong>12 September</p>
+<p><strong>Time:</strong>4.00-6.00</p>
+<p> <strong>Venue:</strong>Auditorium Hall</p>
+<p><strong>Seats:</strong>150</p>
+  </article>
+
+  <article>
+  <h3>Workshop:"Academic Referencing 101"</h3>  
+  <p><strong>Date:</strong>18 September</p>
+  <p> <strong>Time:</strong>5.00-6.00</p>
+  <p><strong>Venue:</strong>Auditorium Hall</p>
+  <p> <strong>Seats:</strong>100</p>
+  </article>
+</section>
+<hr>
+<section id="FAQ">
+  <h2>Frequently asked Questions</h2>
+  <details>
+  <summary><strong>What's Library Time table?</strong></summary>
+  Morning 9.00 - Evening 6.00
+</details>
+
+<details>
+  <summary><strong>What you'll do if book is lost?</strong></summary>
+  You have to charge the book money
+</details>
+
+<details>
+  <summary><strong>Do you have any guest membership?</strong></summary>
+  No, you don't have any
+</details>
+
+</section>
+<hr>
+
+
+<section id="About">
+  <h2>About the Library</h2>
+  <article>
+  <h3>Mission</h3>  
+  <p>The mission of the library is to provide free and equitable access 
+  to information, foster a love of reading, support education and research,
+   and serve as a community hub for lifelong learning.</p>
+  </article>
+    <article>
+  <h3>Team</h3>  
+  
+    <ul>
+     <li>Chief Librarian — Nafisa Karim</li>
+          <li>Deputy Librarian — Farhan Rahman</li>
+          <li>IT & Digital — Sabiha Ahmed</li>
+   </ul>
+
+  </article>
+  </section>
+  <hr>
+  <section id="contact">
+    <address>
+       Scholars Library, Scholars University<br>
+        Mirpur, Dhaka-1216, Bangladesh<br>
+        Email: info@scholarslibrary.example<br>
+        Phone: +880-2-123456
+    </address>
+    <br>
+    <form action="/action.php">
+    <label for="name">
+      <input type="text"id="name" name="name"placeholder="enter your name">
+    </label>
+<br><br>
+     <label for="email">
+      <input type="email"id="email" name="email" placeholder="enter your email">
+    </label>
+<br><br>
+     <label for="area">
+      <textarea id="area" name="area" rows="4" placeholder="write something here..."></textarea>
+    </label>
+    <br><br>
+    <input type="submit" value="send">
+    </form>
+  </section>
+  <section id="Sitemap">
+    <h2>Sitemap</h2>
+    <ul>
+      <li><a href="#Home">Home</a>
+    <ul>
+      <li><a href="#Catalog">Catalog</a></li>
+      <li><a href="#Department">Deparment</a></li>
+      <li><a href="#Services">Services</a></li>
+      <li><a href="#Membership">Membership</a></li>
+      <li><a href="#Events">Events</a></li>
+      <li><a href="#FAQ">FAQ</a></li>
+      <li><a href="#About">About</a></li>
+      <li><a href="#Contact">Contact</a></li>
+      </ul>
+      </li>
+      </ul>
+  </section>
+   </main>
+  <hr>
+  <footer>
+     <p>&copy; 2025 Scholars Library. All rights reserved.</p>
+    <p>Built as a <strong>Static HTML Only</strong> demo. No CSS/JS used.</p>
+  </footer>
+</body>
+</html>
